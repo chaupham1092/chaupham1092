@@ -28,8 +28,18 @@ Full catalogue: [App Store developer page](https://apps.apple.com/ke/developer/t
 
 Expo SDK 54–58 · React Native · TypeScript · Supabase (Auth, Row-Level Security, Realtime, Edge Functions) · RevenueCat in-app purchases · AdMob / App Tracking Transparency · Expo Push notifications · MCP servers and AI APIs · Jest / Detox / CI · GA4, GTM, SQL, A/B testing
 
-## Background
+## Marketing & performance growth
 
-Before mobile development: 9+ years in performance marketing and growth (programmatic, paid search/social, analytics), managing budgets up to $500k/month. That background shapes how I build: analytics from day one, store-listing/ASO thinking, and growth loops built into the product.
+Alongside building products, I bring **9+ years in performance marketing** — paid search, paid social, programmatic, analytics, and experimentation. That background shapes how I build: analytics from day one, store-listing/ASO thinking, and growth loops built into the product.
+
+- **True Media — Activation / Search Strategist (Jul 2024–present):** strategy and activation across CA/UK/US campaigns; resume highlights include a $6M media account, promotion to manage 75% of the account after 1.5 months, and budgets up to $500k/month.
+- **Metric Marketing — Digital Marketing Specialist (2020–2024):** Google/Meta campaigns at $100k+/month spend, GTM/GA4/Looker reporting, regex-based automation, and a reported 3x ROAS.
+- **CHR Media Group — Media Buyer (2018–2019):** keyword/geo strategy, GTM/Pixel implementation, forecasting, and pitch work.
+- **GroupM Vietnam — Programmatic Executive (2015–2017):** programmatic proposals up to $200k/month, DSP campaign monitoring and reporting.
+- **Tools:** GA4, Google Tag Manager, Looker Studio, SQL, regex, and major ad platforms (Google, Bing, Meta, LinkedIn, TikTok, The Trade Desk, Amazon Ads, and more), plus HTML/CSS/JavaScript for tracking and landing pages.
+- **Education:** Red River College Marketing diploma, 4.17 GPA, Dean's Honour Roll all terms.
+- **Product growth:** I apply the same playbook to my own apps — ASO, programmatic SEO, analytics instrumentation, A/B testing, and monetization — reaching roughly 10,000 downloads and 1,000+ monthly active users across the catalogue (approximate).
+
+I'm especially interested in fintech and crypto products, where performance marketing, product analytics, and mobile growth meet — building trackers and consumer apps in that space is what pulled me into mobile development in the first place.
 
 [LinkedIn](https://www.linkedin.com/in/haichaubk/)
